@@ -25,7 +25,6 @@ export default buildConfig({
     user: Users.slug,
     bundler: webpackBundler(),
   },
-  db: () => null, // MongoDB will be configured via mongoURL in init
   collections: [
     Tenants,
     Users,

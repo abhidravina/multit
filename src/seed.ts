@@ -10,8 +10,9 @@ const seed = async () => {
     // Initialize Payload
     await payload.init({
       secret: process.env.PAYLOAD_SECRET!,
+      mongoURL: process.env.MONGODB_URI!,
       local: true,
-    })
+    } as any)
 
     console.log('✅ Payload initialized')
 
