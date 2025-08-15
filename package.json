@@ -3,13 +3,12 @@
   "version": "1.0.0",
   "description": "Multi-tenant event booking system with Payload CMS",
   "main": "dist/server.js",
-
   "scripts": {
     "build": "tsc",
-    "dev": "cross-env NODE_OPTIONS=\"--loader=ts-node/esm --no-warnings\" nodemon",
+    "dev": "nodemon",
     "start": "cross-env NODE_ENV=production node dist/server.js",
     "generate:types": "payload generate:types",
-    "seed": "cross-env NODE_OPTIONS=\"--loader=ts-node/esm --no-warnings\" ts-node src/seed.ts"
+    "seed": "ts-node -r tsconfig-paths/register src/seed.ts"
   },
   "repository": {
     "type": "git",
@@ -38,7 +37,10 @@
     "mongodb": "^6.18.0",
     "nodemon": "^3.1.10",
     "payload": "^2.32.3",
-    "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0"
   }
 }
