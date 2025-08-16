@@ -1,0 +1,48 @@
+{
+  "name": "event-booking-system",
+  "version": "1.0.0",
+  "description": "Multi-tenant event booking system with Payload CMS",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "nodemon",
+    "start": "cross-env NODE_ENV=production node dist/server.js",
+    "generate:types": "payload generate:types",
+    "seed": "ts-node -r tsconfig-paths/register src/seed.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhidravina/multit.git"
+  },
+  "keywords": [
+    "payload",
+    "cms",
+    "multi-tenant",
+    "event-booking"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abhidravina/multit/issues"
+  },
+  "homepage": "https://github.com/abhidravina/multit#readme",
+  "dependencies": {
+    "@payloadcms/bundler-webpack": "^1.0.7",
+    "@payloadcms/richtext-slate": "^1.5.2",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.2.1",
+    "cross-env": "^10.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.17.1",
+    "nodemon": "^3.1.10",
+    "path-to-regexp": "^0.1.7",
+    "payload": "^2.32.3",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0"
+  }
+}
